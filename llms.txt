@@ -1,0 +1,19 @@
+# invite-code-property-onboarding-invite-code-property-python-
+
+> A typed Python example for invite-gated property community onboarding.
+
+## What this repository proves
+
+User outcome: A typed admission decision and migration checklist for a property community.
+Use case: property invite onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.user.create`
+
+Infrai capabilities used: auth.user.create, auth.session.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_property_onboarding.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
